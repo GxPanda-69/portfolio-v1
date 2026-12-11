@@ -14,7 +14,7 @@ const TAGS_SPACING = 200;
   const app = new Application();
 
   await Assets.load({
-    src: "fonts/JetBrainsMono-Light.ttf",
+    src: `${import.meta.env.BASE_URL}fonts/JetBrainsMono-Light.ttf`,
     data: {
       family: "JetBrains Mono", // optional
     },
@@ -26,8 +26,12 @@ const TAGS_SPACING = 200;
   // Append the application canvas to the document body
   document.getElementById("pixi-container")!.appendChild(app.canvas);
 
-  const springTexture = await Assets.load("/assets/rope_base.png");
-  const starTexture = await Assets.load("/assets/star.png");
+  const springTexture = await Assets.load(
+    `${import.meta.env.BASE_URL}assets/rope_base.png`,
+  );
+  const starTexture = await Assets.load(
+    `${import.meta.env.BASE_URL}assets/star.png`,
+  );
 
   setConstant("screenWidth", app.screen.width);
   setConstant("screenHeight", app.screen.height);
@@ -70,7 +74,7 @@ const TAGS_SPACING = 200;
 
   const cards: Card[] = [
     new Card(
-      await Assets.load("/assets/card_about_me.png"),
+      await Assets.load(`${import.meta.env.BASE_URL}assets/card_about_me.png`),
       springs[0],
       30,
       {
@@ -83,7 +87,9 @@ const TAGS_SPACING = 200;
       },
     ),
     new Card(
-      await Assets.load("/assets/card_pcs_studio.png"),
+      await Assets.load(
+        `${import.meta.env.BASE_URL}assets/card_pcs_studio.png`,
+      ),
       springs[1],
       30,
       {
@@ -96,7 +102,7 @@ const TAGS_SPACING = 200;
       },
     ),
     new Card(
-      await Assets.load("/assets/card_music.png"),
+      await Assets.load(`${import.meta.env.BASE_URL}assets/card_music.png`),
       springs[2],
       30,
       {
@@ -110,7 +116,9 @@ const TAGS_SPACING = 200;
     ),
   ];
 
-  const logoText = new Sprite(await Assets.load("assets/logo_text.png"));
+  const logoText = new Sprite(
+    await Assets.load(`${import.meta.env.BASE_URL}assets/logo_text.png`),
+  );
   logoText.anchor = 0.5;
   logoText.zIndex = -1;
 
