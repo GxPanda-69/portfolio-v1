@@ -1,6 +1,7 @@
 const splashMessages: string[] = [
   "Made in human",
   "100% Organic",
+  "100% Numeric",
   "How can I be adopted when I have a twin sister ?",
   "Congolexicomatisation",
   "Made with real code",
@@ -17,6 +18,19 @@ const splashMessages: string[] = [
   "idk brah",
   "goddayum",
   "`; DELETE FROM user WHERE 1 = 1;-- ",
+  "i use arch btw",
+  "Scientists reveal the Hi",
+  "uhh I-I wore a tie",
+  "Nobody move - there's blood on the floor",
+  "Isn't it iron pick",
+  "Only love never hesitates",
+  "J'ai deux passions",
+  "Cupid hit me, Cupid hit me with precision",
+  "stay silly",
+  "and that's a wrap",
+  "Remember old dude from 2019?",
+  "and the weather's so breezy",
+  "Yo, there's a message?",
 ];
 
 function isCurrentDate(
